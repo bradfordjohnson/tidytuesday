@@ -1,0 +1,413 @@
+---
+title: TidyTuesday
+description: Weekly visualizations in R and ggplot2 exploring public datasets.
+toc-title: Year
+lightbox: true
+---
+
+```{=html}
+<style>
+  h2.tt-year {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--bs-heading-color);
+    border-bottom: 1px solid var(--bs-border-color);
+    padding-bottom: 0.5rem;
+    margin-top: 3.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  h2.tt-year::after {
+    content: attr(data-count);
+    margin-left: 0.6rem;
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--bs-secondary-color);
+  }
+
+  .tt-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.75rem 1.75rem;
+    margin: 0.5rem 0 3.25rem;
+  }
+
+  @media (max-width: 900px) {
+    .tt-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 560px) {
+    .tt-grid {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    .tt-card > p:first-child {
+      aspect-ratio: auto;
+    }
+  }
+
+  .tt-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tt-card > p:first-child {
+    margin: 0;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .tt-card > p:first-child a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+  }
+
+  .tt-card img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 4px;
+  }
+
+  .tt-card > p:last-child {
+    margin: 0.6rem 0 0;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--bs-secondary-color);
+  }
+
+  .tt-grid .tt-title {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--bs-heading-color);
+    margin-bottom: 0.12rem;
+  }
+
+  .tt-grid .tt-meta {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+
+  .tt-grid .tt-meta a {
+    color: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .tt-grid .tt-meta a:hover {
+    color: var(--bs-link-color);
+  }
+</style>
+```
+
+## 2025 {#year-2025 .tt-year data-count="9 visuals"}
+
+::: {.tt-grid}
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-04-08/image.png){group="2025" loading="lazy" fig-alt="ER Wait Times" description="ER Wait Times — 2025-04-08" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="ER Wait Times (2025-04-08)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-04-08/image.png"}
+
+[ER Wait Times]{.tt-title} [2025-04-08 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2025/2025-04-08/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="ER Wait Times (2025-04-08)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-04-01/image.png){group="2025" loading="lazy" fig-alt="Pokemon Colors" description="Pokemon Colors — 2025-04-01" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Pokemon Colors (2025-04-01)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-04-01/image.png"}
+
+[Pokemon Colors]{.tt-title} [2025-04-01 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2025/2025-04-01/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Pokemon Colors (2025-04-01)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-03-04/image.png){group="2025" loading="lazy" fig-alt="Long Beach Animal Shelter" description="Long Beach Animal Shelter — 2025-03-04" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Long Beach Animal Shelter (2025-03-04)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-03-04/image.png"}
+
+[Long Beach Animal Shelter]{.tt-title} [2025-03-04 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2025/2025-03-04/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Long Beach Animal Shelter (2025-03-04)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-02-18/image.png){group="2025" loading="lazy" fig-alt="FBI Crime Agencies" description="FBI Crime Agencies — 2025-02-18" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="FBI Crime Agencies (2025-02-18)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-02-18/image.png"}
+
+[FBI Crime Agencies]{.tt-title} [2025-02-18 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2025/2025-02-18/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="FBI Crime Agencies (2025-02-18)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-02-04/image.png){group="2025" loading="lazy" fig-alt="Simpsons Characters" description="Simpsons Characters — 2025-02-04" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Simpsons Characters (2025-02-04)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-02-04/image.png"}
+
+[Simpsons Characters]{.tt-title} [2025-02-04 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2025/2025-02-04/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Simpsons Characters (2025-02-04)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-01-28/image.png){group="2025" loading="lazy" fig-alt="Water Insecurity" description="Water Insecurity — 2025-01-28" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Water Insecurity (2025-01-28)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-01-28/image.png"}
+
+[Water Insecurity]{.tt-title} [2025-01-28 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2025/2025-01-28/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Water Insecurity (2025-01-28)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-01-21/image.png){group="2025" loading="lazy" fig-alt="Himalayan Expeditions" description="Himalayan Expeditions — 2025-01-21" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Himalayan Expeditions (2025-01-21)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-01-21/image.png"}
+
+[Himalayan Expeditions]{.tt-title} [2025-01-21 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2025/2025-01-21/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Himalayan Expeditions (2025-01-21)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-01-14/image.png){group="2025" loading="lazy" fig-alt="Posit Conf Talks" description="Posit Conf Talks — 2025-01-14" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Posit Conf Talks (2025-01-14)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-01-14/image.png"}
+
+[Posit Conf Talks]{.tt-title} [2025-01-14 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2025/2025-01-14/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Posit Conf Talks (2025-01-14)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-01-07/image.png){group="2025" loading="lazy" fig-alt="Atlanta Crime Trends" description="Atlanta Crime Trends — 2025-01-07" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Atlanta Crime Trends (2025-01-07)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2025/2025-01-07/image.png"}
+
+[Atlanta Crime Trends]{.tt-title} [2025-01-07 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2025/2025-01-07/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Atlanta Crime Trends (2025-01-07)"}]{.tt-meta}
+::::
+
+:::
+
+## 2024 {#year-2024 .tt-year data-count="1 visual"}
+
+::: {.tt-grid}
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2024/2024-01-09/image.png){group="2024" loading="lazy" fig-alt="NHL Player Birthplaces" description="NHL Player Birthplaces — 2024-01-09" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="NHL Player Birthplaces (2024-01-09)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2024/2024-01-09/image.png"}
+
+[NHL Player Birthplaces]{.tt-title} [2024-01-09 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2024/2024-01-09/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="NHL Player Birthplaces (2024-01-09)"}]{.tt-meta}
+::::
+
+:::
+
+## 2023 {#year-2023 .tt-year data-count="37 visuals"}
+
+::: {.tt-grid}
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-09-12/image.png){group="2023" loading="lazy" fig-alt="Global Human Day" description="Global Human Day — 2023-09-12" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Global Human Day (2023-09-12)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-09-12/image.png"}
+
+[Global Human Day]{.tt-title} [2023-09-12 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-09-12/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Global Human Day (2023-09-12)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-09-05/image.png){group="2023" loading="lazy" fig-alt="Union Membership" description="Union Membership — 2023-09-05" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Union Membership (2023-09-05)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-09-05/image.png"}
+
+[Union Membership]{.tt-title} [2023-09-05 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-09-05/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Union Membership (2023-09-05)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-08-29/image.png){group="2023" loading="lazy" fig-alt="Fair Use Cases" description="Fair Use Cases — 2023-08-29" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Fair Use Cases (2023-08-29)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-08-29/image.png"}
+
+[Fair Use Cases]{.tt-title} [2023-08-29 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-08-29/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Fair Use Cases (2023-08-29)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-08-22/image.png){group="2023" loading="lazy" fig-alt="Global Refugees" description="Global Refugees — 2023-08-22" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Global Refugees (2023-08-22)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-08-22/image.png"}
+
+[Global Refugees]{.tt-title} [2023-08-22 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-08-22/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Global Refugees (2023-08-22)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-08-15/image.png){group="2023" loading="lazy" fig-alt="Spam Emails" description="Spam Emails — 2023-08-15" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Spam Emails (2023-08-15)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-08-15/image.png"}
+
+[Spam Emails]{.tt-title} [2023-08-15 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-08-15/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Spam Emails (2023-08-15)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-08-08/image.png){group="2023" loading="lazy" fig-alt="Hot Ones Guests" description="Hot Ones Guests — 2023-08-08" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Hot Ones Guests (2023-08-08)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-08-08/image.png"}
+
+[Hot Ones Guests]{.tt-title} [2023-08-08 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-08-08/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Hot Ones Guests (2023-08-08)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-08-01/image.png){group="2023" loading="lazy" fig-alt="US State Demographics" description="US State Demographics — 2023-08-01" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="US State Demographics (2023-08-01)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-08-01/image.png"}
+
+[US State Demographics]{.tt-title} [2023-08-01 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-08-01/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="US State Demographics (2023-08-01)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-07-25/image.png){group="2023" loading="lazy" fig-alt="Scurvy Study" description="Scurvy Study — 2023-07-25" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Scurvy Study (2023-07-25)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-07-25/image.png"}
+
+[Scurvy Study]{.tt-title} [2023-07-25 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-07-25/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Scurvy Study (2023-07-25)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-07-18/image.png){group="2023" loading="lazy" fig-alt="GPT Detectors" description="GPT Detectors — 2023-07-18" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="GPT Detectors (2023-07-18)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-07-18/image.png"}
+
+[GPT Detectors]{.tt-title} [2023-07-18 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-07-18/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="GPT Detectors (2023-07-18)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-07-11/image.png){group="2023" loading="lazy" fig-alt="Global Temperatures" description="Global Temperatures — 2023-07-11" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Global Temperatures (2023-07-11)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-07-11/image.png"}
+
+[Global Temperatures]{.tt-title} [2023-07-11 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-07-11/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Global Temperatures (2023-07-11)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-07-04/image.png){group="2023" loading="lazy" fig-alt="Historical Markers" description="Historical Markers — 2023-07-04" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Historical Markers (2023-07-04)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-07-04/image.png"}
+
+[Historical Markers]{.tt-title} [2023-07-04 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-07-04/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Historical Markers (2023-07-04)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-06-27/image.png){group="2023" loading="lazy" fig-alt="US Populated Places" description="US Populated Places — 2023-06-27" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="US Populated Places (2023-06-27)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-06-27/image.png"}
+
+[US Populated Places]{.tt-title} [2023-06-27 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-06-27/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="US Populated Places (2023-06-27)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-06-20/image.png){group="2023" loading="lazy" fig-alt="UFO Sightings" description="UFO Sightings — 2023-06-20" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="UFO Sightings (2023-06-20)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-06-20/image.png"}
+
+[UFO Sightings]{.tt-title} [2023-06-20 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-06-20/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="UFO Sightings (2023-06-20)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-06-13/image.png){group="2023" loading="lazy" fig-alt="SAFI Survey" description="SAFI Survey — 2023-06-13" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="SAFI Survey (2023-06-13)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-06-13/image.png"}
+
+[SAFI Survey]{.tt-title} [2023-06-13 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-06-13/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="SAFI Survey (2023-06-13)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-06-06/image.png){group="2023" loading="lazy" fig-alt="Global Energy" description="Global Energy — 2023-06-06" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Global Energy (2023-06-06)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-06-06/image.png"}
+
+[Global Energy]{.tt-title} [2023-06-06 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-06-06/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Global Energy (2023-06-06)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-05-30/image.png){group="2023" loading="lazy" fig-alt="Oldest Living People" description="Oldest Living People — 2023-05-30" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Oldest Living People (2023-05-30)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-05-30/image.png"}
+
+[Oldest Living People]{.tt-title} [2023-05-30 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-05-30/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Oldest Living People (2023-05-30)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-05-23/image.png){group="2023" loading="lazy" fig-alt="Squirrel Census" description="Squirrel Census — 2023-05-23" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Squirrel Census (2023-05-23)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-05-23/image.png"}
+
+[Squirrel Census]{.tt-title} [2023-05-23 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-05-23/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Squirrel Census (2023-05-23)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-05-16/image.png){group="2023" loading="lazy" fig-alt="US Tornadoes" description="US Tornadoes — 2023-05-16" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="US Tornadoes (2023-05-16)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-05-16/image.png"}
+
+[US Tornadoes]{.tt-title} [2023-05-16 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-05-16/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="US Tornadoes (2023-05-16)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-05-09/image.png){group="2023" loading="lazy" fig-alt="Child Care Costs" description="Child Care Costs — 2023-05-09" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Child Care Costs (2023-05-09)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-05-09/image.png"}
+
+[Child Care Costs]{.tt-title} [2023-05-09 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-05-09/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Child Care Costs (2023-05-09)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-05-02/image.png){group="2023" loading="lazy" fig-alt="Portal Project" description="Portal Project — 2023-05-02" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Portal Project (2023-05-02)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-05-02/image.png"}
+
+[Portal Project]{.tt-title} [2023-05-02 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-05-02/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Portal Project (2023-05-02)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-04-25/image.png){group="2023" loading="lazy" fig-alt="London Marathon" description="London Marathon — 2023-04-25" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="London Marathon (2023-04-25)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-04-25/image.png"}
+
+[London Marathon]{.tt-title} [2023-04-25 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-04-25/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="London Marathon (2023-04-25)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-04-18/image.png){group="2023" loading="lazy" fig-alt="Crop Production" description="Crop Production — 2023-04-18" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Crop Production (2023-04-18)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-04-18/image.png"}
+
+[Crop Production]{.tt-title} [2023-04-18 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-04-18/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Crop Production (2023-04-18)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-04-11/image.png){group="2023" loading="lazy" fig-alt="Egg Production" description="Egg Production — 2023-04-11" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Egg Production (2023-04-11)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-04-11/image.png"}
+
+[Egg Production]{.tt-title} [2023-04-11 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-04-11/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Egg Production (2023-04-11)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-04-04/image.png){group="2023" loading="lazy" fig-alt="Premier League" description="Premier League — 2023-04-04" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Premier League (2023-04-04)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-04-04/image.png"}
+
+[Premier League]{.tt-title} [2023-04-04 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-04-04/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Premier League (2023-04-04)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-03-28/image.png){group="2023" loading="lazy" fig-alt="World Timezones" description="World Timezones — 2023-03-28" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="World Timezones (2023-03-28)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-03-28/image.png"}
+
+[World Timezones]{.tt-title} [2023-03-28 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-03-28/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="World Timezones (2023-03-28)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-03-21/image.png){group="2023" loading="lazy" fig-alt="Programming Languages" description="Programming Languages — 2023-03-21" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Programming Languages (2023-03-21)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-03-21/image.png"}
+
+[Programming Languages]{.tt-title} [2023-03-21 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-03-21/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Programming Languages (2023-03-21)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-03-14/image.png){group="2023" loading="lazy" fig-alt="European Drugs" description="European Drugs — 2023-03-14" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="European Drugs (2023-03-14)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-03-14/image.png"}
+
+[European Drugs]{.tt-title} [2023-03-14 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-03-14/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="European Drugs (2023-03-14)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-03-07/image.png){group="2023" loading="lazy" fig-alt="Numbat Sightings" description="Numbat Sightings — 2023-03-07" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Numbat Sightings (2023-03-07)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-03-07/image.png"}
+
+[Numbat Sightings]{.tt-title} [2023-03-07 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-03-07/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Numbat Sightings (2023-03-07)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-02-28/image.png){group="2023" loading="lazy" fig-alt="African Languages" description="African Languages — 2023-02-28" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="African Languages (2023-02-28)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-02-28/image.png"}
+
+[African Languages]{.tt-title} [2023-02-28 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-02-28/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="African Languages (2023-02-28)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-02-21/image.png){group="2023" loading="lazy" fig-alt="Bob Ross Paintings" description="Bob Ross Paintings — 2023-02-21" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Bob Ross Paintings (2023-02-21)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-02-21/image.png"}
+
+[Bob Ross Paintings]{.tt-title} [2023-02-21 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-02-21/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Bob Ross Paintings (2023-02-21)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-02-14/image.png){group="2023" loading="lazy" fig-alt="Hollywood Age Gaps" description="Hollywood Age Gaps — 2023-02-14" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Hollywood Age Gaps (2023-02-14)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-02-14/image.png"}
+
+[Hollywood Age Gaps]{.tt-title} [2023-02-14 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-02-14/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Hollywood Age Gaps (2023-02-14)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-02-07/image.png){group="2023" loading="lazy" fig-alt="Big Tech Stocks" description="Big Tech Stocks — 2023-02-07" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Big Tech Stocks (2023-02-07)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-02-07/image.png"}
+
+[Big Tech Stocks]{.tt-title} [2023-02-07 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-02-07/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Big Tech Stocks (2023-02-07)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-01-31/image.png){group="2023" loading="lazy" fig-alt="Pet Cats UK" description="Pet Cats UK — 2023-01-31" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Pet Cats UK (2023-01-31)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-01-31/image.png"}
+
+[Pet Cats UK]{.tt-title} [2023-01-31 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-01-31/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Pet Cats UK (2023-01-31)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-01-24/image.png){group="2023" loading="lazy" fig-alt="Alone TV Show" description="Alone TV Show — 2023-01-24" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Alone TV Show (2023-01-24)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-01-24/image.png"}
+
+[Alone TV Show]{.tt-title} [2023-01-24 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-01-24/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Alone TV Show (2023-01-24)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-01-17/image.png){group="2023" loading="lazy" fig-alt="Art History" description="Art History — 2023-01-17" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="Art History (2023-01-17)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-01-17/image.png"}
+
+[Art History]{.tt-title} [2023-01-17 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-01-17/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="Art History (2023-01-17)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-01-10/image.png){group="2023" loading="lazy" fig-alt="FeederWatch Birds" description="FeederWatch Birds — 2023-01-10" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="FeederWatch Birds (2023-01-10)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-01-10/image.png"}
+
+[FeederWatch Birds]{.tt-title} [2023-01-10 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-01-10/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="FeederWatch Birds (2023-01-10)"}]{.tt-meta}
+::::
+
+:::: {.tt-card}
+![](https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-01-03/image.png){group="2023" loading="lazy" fig-alt="RFID Tracking" description="RFID Tracking — 2023-01-03" data-track-click="true" data-ui-section="tidytuesday-gallery" data-element-type="visual" data-element-text="RFID Tracking (2023-01-03)" data-target-url="https://raw.githubusercontent.com/bradfordjohnson/tidytuesday/main/tidytuesday/2023/2023-01-03/image.png"}
+
+[RFID Tracking]{.tt-title} [2023-01-03 [Source ↗](https://github.com/bradfordjohnson/tidytuesday/blob/main/tidytuesday/2023/2023-01-03/code.R){data-ui-section="tidytuesday-gallery" data-element-type="code-link" data-element-text="RFID Tracking (2023-01-03)"}]{.tt-meta}
+::::
+
+:::
