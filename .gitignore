@@ -4,3 +4,6 @@
 .Ruserdata
 *.Rproj
 temp/
+*.html
+*_files/
+.quarto/
